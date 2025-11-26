@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'corefinity-blue': '#0066CC',
+                        'corefinity-dark': '#001F3F',
+                        'corefinity-light': '#E6F2FF',
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script>window.FontAwesomeConfig = { autoReplaceSvg: 'nest'};</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <style>
+        ::-webkit-scrollbar { display: none; }
+        
+        .mega-menu {
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+        }
+        
+        .mega-menu.active {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        
+        .scroll-animation {
+            animation: scroll 30s linear infinite;
+        }
+        
+        .scroll-animation:hover {
+            animation-play-state: paused;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased bg-white">
+
+<header id="header" class="fixed top-0 left-0 right-0 bg-white shadow-sm z-50">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="flex items-center justify-between h-20">
+            <div class="flex items-center space-x-12">
+                <a href="#" class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-corefinity-blue rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-xl">C</span>
+                    </div>
+                    <span class="text-2xl font-bold text-corefinity-dark">Corefinity</span>
+                </a>
+                
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <div class="relative group">
+                        <button class="flex items-center space-x-1 text-gray-700 hover:text-corefinity-blue font-medium transition-colors">
+                            <span>Solutions</span>
+                            <i class="fa-solid fa-chevron-down text-xs"></i>
+                        </button>
+                    </div>
+                    <a href="#" class="text-gray-700 hover:text-corefinity-blue font-medium transition-colors">Hosting</a>
+                    <a href="#" class="text-gray-700 hover:text-corefinity-blue font-medium transition-colors">Agency</a>
+                    <a href="#" class="text-gray-700 hover:text-corefinity-blue font-medium transition-colors">Case Studies</a>
+                    <a href="#" class="text-gray-700 hover:text-corefinity-blue font-medium transition-colors">Support</a>
+                    <a href="#" class="text-gray-700 hover:text-corefinity-blue font-medium transition-colors">About</a>
+                </nav>
+            </div>
+            
+            <div class="flex items-center space-x-4">
+                <button class="hidden lg:block px-5 py-2.5 text-corefinity-blue border border-corefinity-blue rounded-lg hover:bg-corefinity-light transition-colors font-medium">
+                    Login
+                </button>
+                <button class="hidden lg:block px-5 py-2.5 bg-corefinity-blue text-white rounded-lg hover:bg-blue-700 transition-colors font-medium">
+                    Get Started
+                </button>
+                <button class="lg:hidden text-gray-700">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <div id="mega-menu" class="mega-menu absolute top-full left-0 right-0 bg-white border-t border-gray-100 shadow-lg">
+        <div class="max-w-7xl mx-auto px-6 py-10">
+            <div class="grid grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-sm font-bold text-corefinity-dark uppercase tracking-wider mb-4">Platforms</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="flex items-start space-x-3 text-gray-700 hover:text-corefinity-blue transition-colors group">
+                            <i class="fa-brands fa-magento text-lg mt-0.5 text-corefinity-blue"></i>
+                            <div>
+                                <div class="font-medium group-hover:text-corefinity-blue">Magento Hosting</div>
+                                <div class="text-xs text-gray-500">Optimized Adobe Commerce hosting</div>
+                            </div>
+                        </a></li>
+                        <li><a href="#" class="flex items-start space-x-3 text-gray-700 hover:text-corefinity-blue transition-colors group">
+                            <i class="fa-brands fa-laravel text-lg mt-0.5 text-corefinity-blue"></i>
+                            <div>
+                                <div class="font-medium group-hover:text-corefinity-blue">Laravel Hosting</div>
+                                <div class="text-xs text-gray-500">High-performance Laravel infrastructure</div>
+                            </div>
+                        </a></li>
+                        <li><a href="#" class="flex items-start space-x-3 text-gray-700 hover:text-corefinity-blue transition-colors group">
+                            <i class="fa-brands fa-shopify text-lg mt-0.5 text-corefinity-blue"></i>
+                            <div>
+                                <div class="font-medium group-hover:text-corefinity-blue">Shopware Hosting</div>
+                                <div class="text-xs text-gray-500">Scalable Shopware solutions</div>
+                            </div>
+                        </a></li>
+                        <li><a href="#" class="flex items-start space-x-3 text-gray-700 hover:text-corefinity-blue transition-colors group">
+                            <i class="fa-brands fa-wordpress text-lg mt-0.5 text-corefinity-blue"></i>
+                            <div>
+                                <div class="font-medium group-hover:text-corefinity-blue">WordPress Hosting</div>
+                                <div class="text-xs text-gray-500">Enterprise WordPress hosting</div>
+                            </div>
+                        </a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-sm font-bold text-corefinity-dark uppercase tracking-wider mb-4">Services</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="flex items-start space-x-3 text-gray-700 hover:text-corefinity-blue transition-colors group">
+                            <i class="fa-solid fa-server text-lg mt-0.5 text-corefinity-blue"></i>
+                            <div>
+                                <div class="font-medium group-hover:text-corefinity-blue">Managed Hosting</div>
+                                <div class="text-xs text-gray-500">Fully managed infrastructure</div>
+                            </div>
+                        </a></li>
+                        <li><a href="#" class="flex items-start space-x-3 text-gray-700 hover:text-corefinity-blue transition-colors group">
+                            <i class="fa-solid fa-cloud text-lg mt-0.5 text-corefinity-blue"></i>
+                            <div>
+                                <div class="font-medium group-hover:text-corefinity-blue">Cloud Infrastructure</div>
+                                <div class="text-xs text-gray-500">Scalable cloud solutions</div>
+                            </div>
+                        </a></li>
+                        <li><a href="#" class="flex items-start space-x-3 text-gray-700 hover:text-corefinity-blue transition-colors group">
+                            <i class="fa-solid fa-shield-halved text-lg mt-0.5 text-corefinity-blue"></i>
+                            <div>
+                                <div class="font-medium group-hover:text-corefinity-blue">Security Services</div>
+                                <div class="text-xs text-gray-500">Advanced security & compliance</div>
+                            </div>
+                        </a></li>
+                        <li><a href="#" class="flex items-start space-x-3 text-gray-700 hover:text-corefinity-blue transition-colors group">
+                            <i class="fa-solid fa-headset text-lg mt-0.5 text-corefinity-blue"></i>
+                            <div>
+                                <div class="font-medium group-hover:text-corefinity-blue">24/7 Support</div>
+                                <div class="text-xs text-gray-500">UK-based expert support</div>
+                            </div>
+                        </a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-sm font-bold text-corefinity-dark uppercase tracking-wider mb-4">Resources</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="flex items-start space-x-3 text-gray-700 hover:text-corefinity-blue transition-colors group">
+                            <i class="fa-solid fa-book text-lg mt-0.5 text-corefinity-blue"></i>
+                            <div>
+                                <div class="font-medium group-hover:text-corefinity-blue">Documentation</div>
+                                <div class="text-xs text-gray-500">Technical guides & APIs</div>
+                            </div>
+                        </a></li>
+                        <li><a href="#" class="flex items-start space-x-3 text-gray-700 hover:text-corefinity-blue transition-colors group">
+                            <i class="fa-solid fa-chart-line text-lg mt-0.5 text-corefinity-blue"></i>
+                            <div>
+                                <div class="font-medium group-hover:text-corefinity-blue">Performance Audits</div>
+                                <div class="text-xs text-gray-500">Benchmark comparisons</div>
+                            </div>
+                        </a></li>
+                        <li><a href="#" class="flex items-start space-x-3 text-gray-700 hover:text-corefinity-blue transition-colors group">
+                            <i class="fa-solid fa-blog text-lg mt-0.5 text-corefinity-blue"></i>
+                            <div>
+                                <div class="font-medium group-hover:text-corefinity-blue">Blog</div>
+                                <div class="text-xs text-gray-500">Latest insights & updates</div>
+                            </div>
+                        </a></li>
+                        <li><a href="#" class="flex items-start space-x-3 text-gray-700 hover:text-corefinity-blue transition-colors group">
+                            <i class="fa-solid fa-graduation-cap text-lg mt-0.5 text-corefinity-blue"></i>
+                            <div>
+                                <div class="font-medium group-hover:text-corefinity-blue">Webinars</div>
+                                <div class="text-xs text-gray-500">Live training sessions</div>
+                            </div>
+                        </a></li>
+                    </ul>
+                </div>
+                
+                <div class="bg-gradient-to-br from-corefinity-blue to-blue-700 rounded-xl p-6 text-white">
+                    <h3 class="text-lg font-bold mb-2">Need Expert Advice?</h3>
+                    <p class="text-sm text-blue-100 mb-4">Speak to our infrastructure specialists about your requirements</p>
+                    <button class="w-full px-4 py-2.5 bg-white text-corefinity-blue rounded-lg hover:bg-gray-50 transition-colors font-medium">
+                        Chat to an Expert
+                    </button>
+                    <div class="mt-4 pt-4 border-t border-blue-400">
+                        <div class="flex items-center space-x-2 text-sm">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+44 (0) 123 456 7890</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section id="hero" class="relative h-[680px] flex items-center bg-gradient-to-br from-corefinity-dark via-gray-900 to-corefinity-dark overflow-hidden" style="margin-top: 80px;">
+        <div class="absolute inset-0 opacity-90">
+            <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/580e792fb4-d784dba2b71f7fd1b315.png" alt="abstract network connections and server infrastructure, modern technology background, dark blue theme" />
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-r from-corefinity-dark/95 to-transparent"></div>
+        
+        <div class="relative max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <div class="inline-block px-4 py-2 bg-corefinity-blue/20 rounded-full text-corefinity-light text-sm font-medium mb-6">
+                    <i class="fa-solid fa-award mr-2"></i>
+                    Award-Winning Managed Hosting
+                </div>
+                <h1 class="text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
+                    We are platform agnostic <span class="text-corefinity-blue">cloud and infrastructure specialists</span>
+                </h1>
+                <p class="text-xl text-gray-300 mb-8 leading-relaxed">
+                    Modernizing hosting for mission-critical and ecommerce applications. Built by developers, trusted by enterprises worldwide for unmatched performance, security, and support.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <button class="px-8 py-4 bg-corefinity-blue text-white rounded-lg hover:bg-blue-700 transition-colors font-semibold text-lg shadow-lg shadow-corefinity-blue/30">
+                        <i class="fa-solid fa-comments mr-2"></i>
+                        Chat to an Expert
+                    </button>
+                    <button class="px-8 py-4 bg-white/10 text-white rounded-lg hover:bg-white/20 transition-colors font-semibold text-lg backdrop-blur-sm border border-white/20">
+                        <i class="fa-solid fa-play mr-2"></i>
+                        Watch Demo
+                    </button>
+                </div>
+                <div class="mt-10 flex items-center space-x-8 text-gray-300">
+                    <div class="flex items-center space-x-2">
+                        <i class="fa-solid fa-check-circle text-green-400"></i>
+                        <span>99.99% Uptime SLA</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <i class="fa-solid fa-check-circle text-green-400"></i>
+                        <span>24/7 UK Support</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hidden lg:block">
+                <div class="relative">
+                    <div class="absolute -top-10 -right-10 w-72 h-72 bg-corefinity-blue/20 rounded-full blur-3xl"></div>
+                    <div class="relative bg-white/5 backdrop-blur-xl rounded-2xl p-8 border border-white/10">
+                        <div class="space-y-6">
+                            <div class="flex items-center justify-between p-4 bg-green-500/10 rounded-lg border border-green-500/20">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-10 h-10 bg-green-500 rounded-full flex items-center justify-center">
+                                        <i class="fa-solid fa-server text-white"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-white font-semibold">All Systems Operational</div>
+                                        <div class="text-green-400 text-sm">100% Uptime Today</div>
+                                    </div>
+                                </div>
+                                <div class="text-2xl font-bold text-green-400">✓</div>
+                            </div>
+                            
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="p-4 bg-white/5 rounded-lg border border-white/10">
+                                    <div class="text-gray-400 text-sm mb-1">Response Time</div>
+                                    <div class="text-2xl font-bold text-white">7 <span class="text-sm text-gray-400">min</span></div>
+                                </div>
+                                <div class="p-4 bg-white/5 rounded-lg border border-white/10">
+                                    <div class="text-gray-400 text-sm mb-1">Load Time</div>
+                                    <div class="text-2xl font-bold text-white">0.8 <span class="text-sm text-gray-400">sec</span></div>
+                                </div>
+                            </div>
+                            
+                            <div class="p-4 bg-corefinity-blue/10 rounded-lg border border-corefinity-blue/20">
+                                <div class="flex items-center space-x-3 mb-3">
+                                    <i class="fa-solid fa-shield-halved text-corefinity-blue text-xl"></i>
+                                    <span class="text-white font-semibold">Security Status</span>
+                                </div>
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between text-sm">
+                                        <span class="text-gray-400">DDoS Protection</span>
+                                        <span class="text-green-400">Active</span>
+                                    </div>
+                                    <div class="flex items-center justify-between text-sm">
+                                        <span class="text-gray-400">SSL Certificate</span>
+                                        <span class="text-green-400">Valid</span>
+                                    </div>
+                                    <div class="flex items-center justify-between text-sm">
+                                        <span class="text-gray-400">Firewall</span>
+                                        <span class="text-green-400">Protected</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="trusted-partners" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-corefinity-dark mb-3">Trusted by Leading Brands</h2>
+                <p class="text-gray-600">Powering ecommerce success for hundreds of global merchants</p>
+            </div>
+            <div class="relative overflow-hidden">
+                <div class="flex space-x-12 scroll-animation">
+                    <div class="flex-shrink-0 w-40 h-20 bg-white rounded-lg shadow-sm flex items-center justify-center grayscale hover:grayscale-0 transition-all">
+                        <img class="w-32 h-auto object-contain" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/bf29915faa-2576821bcf5475ec555a.png" alt="Mercedes-Benz logo" />
+                    </div>
+                    <div class="flex-shrink-0 w-40 h-20 bg-white rounded-lg shadow-sm flex items-center justify-center grayscale hover:grayscale-0 transition-all">
+                        <img class="w-32 h-auto object-contain" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/af9d148193-fc05555e6b94499d9ca1.png" alt="EGO brand logo" />
+                    </div>
+                    <div class="flex-shrink-0 w-40 h-20 bg-white rounded-lg shadow-sm flex items-center justify-center grayscale hover:grayscale-0 transition-all">
+                        <img class="w-32 h-auto object-contain" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/34697de6b9-923523ffb053a4685fb4.png" alt="BMW logo" />
+                    </div>
+                    <div class="flex-shrink-0 w-40 h-20 bg-white rounded-lg shadow-sm flex items-center justify-center grayscale hover:grayscale-0 transition-all">
+                        <img class="w-32 h-auto object-contain" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/1ee9147a73-5a1330570f3392e331b7.png" alt="Adidas logo" />
+                    </div>
+                    <div class="flex-shrink-0 w-40 h-20 bg-white rounded-lg shadow-sm flex items-center justify-center grayscale hover:grayscale-0 transition-all">
+                        <img class="w-32 h-auto object-contain" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/3d36434c9a-7627c4e64c477b278885.png" alt="Nike logo" />
+                    </div>
+                    <div class="flex-shrink-0 w-40 h-20 bg-white rounded-lg shadow-sm flex items-center justify-center grayscale hover:grayscale-0 transition-all">
+                        <img class="w-32 h-auto object-contain" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/5115034802-0d1cb0c0c4d635853d37.png" alt="Samsung logo" />
+                    </div>
+                    <div class="flex-shrink-0 w-40 h-20 bg-white rounded-lg shadow-sm flex items-center justify-center grayscale hover:grayscale-0 transition-all">
+                        <img class="w-32 h-auto object-contain" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/bf29915faa-2576821bcf5475ec555a.png" alt="Mercedes-Benz logo" />
+                    </div>
+                    <div class="flex-shrink-0 w-40 h-20 bg-white rounded-lg shadow-sm flex items-center justify-center grayscale hover:grayscale-0 transition-all">
+                        <img class="w-32 h-auto object-contain" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/af9d148193-fc05555e6b94499d9ca1.png" alt="EGO brand logo" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="supported-platforms" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-corefinity-dark mb-3">Supported Platforms & Applications</h2>
+                <p class="text-gray-600">Expert hosting for leading ecommerce and web platforms</p>
+            </div>
+            <div class="relative overflow-hidden">
+                <div class="flex space-x-16 scroll-animation">
+                    <div class="flex-shrink-0 text-center">
+                        <div class="w-24 h-24 mx-auto mb-3 bg-gray-50 rounded-xl flex items-center justify-center hover:bg-corefinity-light transition-colors">
+                            <i class="fa-brands fa-magento text-5xl text-corefinity-blue"></i>
+                        </div>
+                        <div class="font-semibold text-gray-700">Magento</div>
+                    </div>
+                    <div class="flex-shrink-0 text-center">
+                        <div class="w-24 h-24 mx-auto mb-3 bg-gray-50 rounded-xl flex items-center justify-center hover:bg-corefinity-light transition-colors">
+                            <i class="fa-brands fa-laravel text-5xl text-red-500"></i>
+                        </div>
+                        <div class="font-semibold text-gray-700">Laravel</div>
+                    </div>
+                    <div class="flex-shrink-0 text-center">
+                        <div class="w-24 h-24 mx-auto mb-3 bg-gray-50 rounded-xl flex items-center justify-center hover:bg-corefinity-light transition-colors">
+                            <i class="fa-brands fa-shopify text-5xl text-green-600"></i>
+                        </div>
+                        <div class="font-semibold text-gray-700">Shopware</div>
+                    </div>
+                    <div class="flex-shrink-0 text-center">
+                        <div class="w-24 h-24 mx-auto mb-3 bg-gray-50 rounded-xl flex items-center justify-center hover:bg-corefinity-light transition-colors">
+                            <i class="fa-brands fa-wordpress text-5xl text-blue-600"></i>
+                        </div>
+                        <div class="font-semibold text-gray-700">WordPress</div>
+                    </div>
+                    <div class="flex-shrink-0 text-center">
+                        <div class="w-24 h-24 mx-auto mb-3 bg-gray-50 rounded-xl flex items-center justify-center hover:bg-corefinity-light transition-colors">
+                            <i class="fa-brands fa-symfony text-5xl text-gray-700"></i>
+                        </div>
+                        <div class="font-semibold text-gray-700">Symfony</div>
+                    </div>
+                    <div class="flex-shrink-0 text-center">
+                        <div class="w-24 h-24 mx-auto mb-3 bg-gray-50 rounded-xl flex items-center justify-center hover:bg-corefinity-light transition-colors">
+                            <i class="fa-brands fa-react text-5xl text-cyan-500"></i>
+                        </div>
+                        <div class="font-semibold text-gray-700">React</div>
+                    </div>
+                    <div class="flex-shrink-0 text-center">
+                        <div class="w-24 h-24 mx-auto mb-3 bg-gray-50 rounded-xl flex items-center justify-center hover:bg-corefinity-light transition-colors">
+                            <i class="fa-brands fa-magento text-5xl text-corefinity-blue"></i>
+                        </div>
+                        <div class="font-semibold text-gray-700">Magento</div>
+                    </div>
+                    <div class="flex-shrink-0 text-center">
+                        <div class="w-24 h-24 mx-auto mb-3 bg-gray-50 rounded-xl flex items-center justify-center hover:bg-corefinity-light transition-colors">
+                            <i class="fa-brands fa-laravel text-5xl text-red-500"></i>
+                        </div>
+                        <div class="font-semibold text-gray-700">Laravel</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer-story" class="py-20 bg-gradient-to-br from-corefinity-dark to-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <div class="inline-block px-4 py-2 bg-corefinity-blue/20 rounded-full text-corefinity-light text-sm font-medium mb-6">
+                        <i class="fa-solid fa-code mr-2"></i>
+                        Our Story
+                    </div>
+                    <h2 class="text-4xl font-bold mb-6">Built by (ex) Developers for Developers</h2>
+                    <div class="space-y-4 text-gray-300 text-lg leading-relaxed">
+                        <p>
+                            Corefinity was founded by Magento developers who were frustrated with slow, inflexible hosting and set out to build the fastest, most reliable eCommerce stack. Our platform is engineered by certified developers and engineers with years of hands-on experience supporting Magento, Shopware and other leading platforms.
+                        </p>
+                        <p>
+                            Every part of the stack is developer and agency friendly, with the tools, documentation and support you need to ship quickly and scale confidently. This is hosting created by people who use to build stores every day, trusted by hundreds of merchants to power secure and successful eCommerce.
+                        </p>
+                    </div>
+                    <button class="mt-8 px-8 py-4 bg-corefinity-blue text-white rounded-lg hover:bg-blue-700 transition-colors font-semibold inline-flex items-center space-x-2">
+                        <span>Read More About Our Story</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <div class="relative">
+                    <div class="absolute -top-10 -right-10 w-64 h-64 bg-corefinity-blue/20 rounded-full blur-3xl"></div>
+                    <div class="relative h-[500px] overflow-hidden rounded-2xl shadow-2xl">
+                        <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/9bd7b8e809-66dfc19301bd9d5adcf8.png" alt="team of developers working on computers in modern office, collaborative workspace, technology startup atmosphere" />
+                    </div>
+                    <div class="absolute -bottom-6 -left-6 bg-white text-corefinity-dark p-6 rounded-xl shadow-xl max-w-xs">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center">
+                                <i class="fa-solid fa-award text-white text-2xl"></i>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-bold">10+ Years</div>
+                                <div class="text-gray-600">Industry Experience</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="client-trust" class="py-16 bg-corefinity-light">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-corefinity-dark mb-3">Trusted By</h2>
+                <p class="text-gray-600">Join hundreds of successful merchants worldwide</p>
+            </div>
+            <div class="relative overflow-hidden">
+                <div class="flex space-x-8 scroll-animation">
+                    <div class="flex-shrink-0 bg-white rounded-lg p-6 shadow-sm w-80">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <img src="https://leanlivingjourney.com/wp-content/uploads/2025/10/images-3.jpeg" alt="Client" class="w-12 h-12 rounded-full object-cover">
+                            <div>
+                                <div class="font-semibold text-gray-900">John Smith</div>
+                                <div class="text-sm text-gray-600">CTO, TechCorp</div>
+                            </div>
+                        </div>
+                        <p class="text-gray-700">"Outstanding performance and support. Our site has never been faster!"</p>
+                    </div>
+                    <div class="flex-shrink-0 bg-white rounded-lg p-6 shadow-sm w-80">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <img src="https://leanlivingjourney.com/wp-content/uploads/2025/10/images-6.jpeg" alt="Client" class="w-12 h-12 rounded-full object-cover">
+                            <div>
+                                <div class="font-semibold text-gray-900">Sarah Johnson</div>
+                                <div class="text-sm text-gray-600">Director, Commerce Inc</div>
+                            </div>
+                        </div>
+                        <p class="text-gray-700">"Corefinity transformed our infrastructure. Highly recommended!"</p>
+                    </div>
+                    <div class="flex-shrink-0 bg-white rounded-lg p-6 shadow-sm w-80">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <img src="https://leanlivingjourney.com/wp-content/uploads/2025/10/images-1.jpeg" alt="Client" class="w-12 h-12 rounded-full object-cover">
+                            <div>
+                                <div class="font-semibold text-gray-900">Michael Chen</div>
+                                <div class="text-sm text-gray-600">Lead Developer, ShopHub</div>
+                            </div>
+                        </div>
+                        <p class="text-gray-700">"Best hosting decision we've made. The support team is incredible!"</p>
+                    </div>
+                    <div class="flex-shrink-0 bg-white rounded-lg p-6 shadow-sm w-80">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <img src="https://leanlivingjourney.com/wp-content/uploads/2025/10/images-6.jpeg" alt="Client" class="w-12 h-12 rounded-full object-cover">
+                            <div>
+                                <div class="font-semibold text-gray-900">Emily Davis</div>
+                                <div class="text-sm text-gray-600">CEO, Retail Plus</div>
+                            </div>
+                        </div>
+                        <p class="text-gray-700">"Exceptional reliability and performance. Worth every penny!"</p>
+                    </div>
+                    <div class="flex-shrink-0 bg-white rounded-lg p-6 shadow-sm w-80">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <img src="https://leanlivingjourney.com/wp-content/uploads/2025/10/images-3.jpeg" alt="Client" class="w-12 h-12 rounded-full object-cover">
+                            <div>
+                                <div class="font-semibold text-gray-900">John Smith</div>
+                                <div class="text-sm text-gray-600">CTO, TechCorp</div>
+                            </div>
+                        </div>
+                        <p class="text-gray-700">"Outstanding performance and support. Our site has never been faster!"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="redefine-hosting" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-corefinity-dark mb-4">Let Us Redefine Your eCommerce Hosting</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Experience the difference with our comprehensive hosting solutions designed for modern eCommerce</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div id="performance-card" class="group bg-white border-2 border-gray-200 rounded-2xl p-8 hover:border-corefinity-blue hover:shadow-xl transition-all duration-300">
+                    <div class="w-16 h-16 bg-gradient-to-br from-corefinity-blue to-blue-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-rocket text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-corefinity-dark mb-4">Performance</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">Lightning-fast load times with optimized infrastructure and advanced caching strategies. Experience up to 3x faster page loads compared to traditional hosting.</p>
+                    <button class="text-corefinity-blue font-semibold inline-flex items-center space-x-2 group-hover:translate-x-2 transition-transform">
+                        <span>Learn More</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <div id="scalability-card" class="group bg-white border-2 border-gray-200 rounded-2xl p-8 hover:border-corefinity-blue hover:shadow-xl transition-all duration-300">
+                    <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-chart-line text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-corefinity-dark mb-4">Scalability</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">Seamlessly scale your infrastructure to handle traffic spikes and business growth. Auto-scaling capabilities ensure your site stays online during peak periods.</p>
+                    <button class="text-corefinity-blue font-semibold inline-flex items-center space-x-2 group-hover:translate-x-2 transition-transform">
+                        <span>Learn More</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <div id="security-card" class="group bg-white border-2 border-gray-200 rounded-2xl p-8 hover:border-corefinity-blue hover:shadow-xl transition-all duration-300">
+                    <div class="w-16 h-16 bg-gradient-to-br from-red-500 to-red-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-shield-halved text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-corefinity-dark mb-4">Security</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">Enterprise-grade security with DDoS protection, WAF, and continuous monitoring. GDPR compliant with regular security audits and penetration testing.</p>
+                    <button class="text-corefinity-blue font-semibold inline-flex items-center space-x-2 group-hover:translate-x-2 transition-transform">
+                        <span>Learn More</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <div id="support-card" class="group bg-white border-2 border-gray-200 rounded-2xl p-8 hover:border-corefinity-blue hover:shadow-xl transition-all duration-300">
+                    <div class="w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-headset text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-corefinity-dark mb-4">Support</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">24/7/365 UK-based expert support with average 7-minute emergency response time. Direct access to senior engineers, no first-line filters.</p>
+                    <button class="text-corefinity-blue font-semibold inline-flex items-center space-x-2 group-hover:translate-x-2 transition-transform">
+                        <span>Learn More</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="case-studies" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-corefinity-dark mb-4">Case Studies</h2>
+                <p class="text-xl text-gray-600">See how we've helped leading brands achieve exceptional results</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-8 mb-12">
+                <div id="ego-case-study" class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300">
+                    <div class="h-64 overflow-hidden">
+                        <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/1f8bc66bcd-dd4899d95bdaa3c2c3b3.png" alt="modern ecommerce website on laptop screen, professional product photography, EGO brand" />
+                    </div>
+                    <div class="p-8">
+                        <div class="flex items-center space-x-3 mb-4">
+                            <div class="w-12 h-12 bg-corefinity-blue rounded-lg flex items-center justify-center">
+                                <span class="text-white font-bold text-xl">E</span>
+                            </div>
+                            <h3 class="text-2xl font-bold text-corefinity-dark">EGO</h3>
+                        </div>
+                        <p class="text-gray-600 mb-6 leading-relaxed">
+                            EGO experienced a 250% increase in conversion rates and 3x faster page load times after migrating to Corefinity. Our optimized Magento infrastructure handled their Black Friday traffic spike with zero downtime.
+                        </p>
+                        <div class="grid grid-cols-3 gap-4 mb-6 p-4 bg-corefinity-light rounded-lg">
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-corefinity-blue">250%</div>
+                                <div class="text-xs text-gray-600">Conversion Increase</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-corefinity-blue">3x</div>
+                                <div class="text-xs text-gray-600">Faster Load Times</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-corefinity-blue">0</div>
+                                <div class="text-xs text-gray-600">Downtime</div>
+                            </div>
+                        </div>
+                        <button class="w-full px-6 py-3 bg-corefinity-blue text-white rounded-lg hover:bg-blue-700 transition-colors font-semibold">
+                            Read Full Case Study
+                        </button>
+                    </div>
+                </div>
+                
+                <div id="mercedes-case-study" class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300">
+                    <div class="h-64 overflow-hidden">
+                        <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/3520fd4a96-b56b34361eb429feb89f.png" alt="Mercedes-Benz luxury car dealership website, premium automotive ecommerce platform" />
+                    </div>
+                    <div class="p-8">
+                        <div class="flex items-center space-x-3 mb-4">
+                            <div class="w-12 h-12 bg-gray-900 rounded-lg flex items-center justify-center">
+                                <span class="text-white font-bold text-xl">MB</span>
+                            </div>
+                            <h3 class="text-2xl font-bold text-corefinity-dark">Mercedes-Benz</h3>
+                        </div>
+                        <p class="text-gray-600 mb-6 leading-relaxed">
+                            Mercedes-Benz UK achieved 99.99% uptime and reduced infrastructure costs by 40% while improving performance. Our enterprise-grade security and compliance solutions met their stringent requirements.
+                        </p>
+                        <div class="grid grid-cols-3 gap-4 mb-6 p-4 bg-corefinity-light rounded-lg">
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-corefinity-blue">99.99%</div>
+                                <div class="text-xs text-gray-600">Uptime SLA</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-corefinity-blue">40%</div>
+                                <div class="text-xs text-gray-600">Cost Reduction</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-corefinity-blue">100%</div>
+                                <div class="text-xs text-gray-600">Compliance</div>
+                            </div>
+                        </div>
+                        <button class="w-full px-6 py-3 bg-corefinity-blue text-white rounded-lg hover:bg-blue-700 transition-colors font-semibold">
+                            Read Full Case Study
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <button class="px-8 py-4 bg-white text-corefinity-blue border-2 border-corefinity-blue rounded-lg hover:bg-corefinity-light transition-colors font-semibold text-lg inline-flex items-center space-x-2">
+                    <span>View All Of Our Case Studies</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="key-metrics" class="py-20 bg-gradient-to-br from-corefinity-dark to-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Key Metrics</h2>
+                <p class="text-xl text-gray-300">Numbers that speak for themselves</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div id="uptime-metric" class="bg-white/5 backdrop-blur-xl rounded-2xl p-10 border border-white/10 text-center hover:bg-white/10 transition-all">
+                    <div class="w-20 h-20 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-check text-white text-3xl"></i>
+                    </div>
+                    <div class="text-6xl font-bold mb-3 text-green-400">99.99%</div>
+                    <div class="text-xl font-semibold mb-2">Uptime Average</div>
+                    <p class="text-gray-400">Industry-leading reliability with comprehensive SLA guarantees</p>
+                </div>
+                
+                <div id="support-metric" class="bg-white/5 backdrop-blur-xl rounded-2xl p-10 border border-white/10 text-center hover:bg-white/10 transition-all">
+                    <div class="w-20 h-20 bg-corefinity-blue rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-headset text-white text-3xl"></i>
+                    </div>
+                    <div class="text-6xl font-bold mb-3 text-corefinity-blue">24/7/365</div>
+                    <div class="text-xl font-semibold mb-2">UK Based Global Support</div>
+                    <p class="text-gray-400">Expert support team available around the clock</p>
+                </div>
+                
+                <div id="response-metric" class="bg-white/5 backdrop-blur-xl rounded-2xl p-10 border border-white/10 text-center hover:bg-white/10 transition-all">
+                    <div class="w-20 h-20 bg-purple-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-clock text-white text-3xl"></i>
+                    </div>
+                    <div class="text-6xl font-bold mb-3 text-purple-400">7 Min</div>
+                    <div class="text-xl font-semibold mb-2">Average Emergency Response Time</div>
+                    <p class="text-gray-400">Rapid response to critical issues when you need us most</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="corefinity-features" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-corefinity-dark mb-4">What You Get With Corefinity</h2>
+                <p class="text-xl text-gray-600">Comprehensive hosting solutions tailored for enterprise eCommerce</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div id="feature-magento" class="bg-gradient-to-br from-gray-50 to-white border border-gray-200 rounded-xl p-6 hover:shadow-lg transition-all">
+                    <div class="w-16 h-16 bg-corefinity-blue/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa-brands fa-magento text-corefinity-blue text-3xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-corefinity-dark mb-2">Magento & Adobe Commerce Specialists</h3>
+                    <p class="text-gray-600 text-sm">Certified experts with deep platform knowledge</p>
+                </div>
+                
+                <div id="feature-gdpr" class="bg-gradient-to-br from-gray-50 to-white border border-gray-200 rounded-xl p-6 hover:shadow-lg transition-all">
+                    <div class="w-16 h-16 bg-green-500/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-shield-halved text-green-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-corefinity-dark mb-2">GDPR Compliant Processes</h3>
+                    <p class="text-gray-600 text-sm">Full compliance with data protection regulations</p>
+                </div>
+                
+                <div id="feature-engineers" class="bg-gradient-to-br from-gray-50 to-white border border-gray-200 rounded-xl p-6 hover:shadow-lg transition-all">
+                    <div class="w-16 h-16 bg-purple-500/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-user-tie text-purple-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-corefinity-dark mb-2">Direct Access to Engineers</h3>
+                    <p class="text-gray-600 text-sm">No first-line filters, speak directly to experts</p>
+                </div>
+                
+                <div id="feature-control" class="bg-gradient-to-br from-gray-50 to-white border border-gray-200 rounded-xl p-6 hover:shadow-lg transition-all">
+                    <div class="w-16 h-16 bg-blue-500/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-sliders text-blue-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-corefinity-dark mb-2">Control Panel With CI/CD</h3>
+                    <p class="text-gray-600 text-sm">Modern deployment pipelines and automation</p>
+                </div>
+                
+                <div id="feature-reviews" class="bg-gradient-to-br from-gray-50 to-white border border-gray-200 rounded-xl p-6 hover:shadow-lg transition-all">
+                    <div class="w-16 h-16 bg-orange-500/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-chart-line text-orange-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-corefinity-dark mb-2">Scheduled Infrastructure Reviews</h3>
+                    <p class="text-gray-600 text-sm">Regular performance and optimization audits</p>
+                </div>
+                
+                <div id="feature-security" class="bg-gradient-to-br from-gray-50 to-white border border-gray-200 rounded-xl p-6 hover:shadow-lg transition-all">
+                    <div class="w-16 h-16 bg-red-500/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-lock text-red-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-corefinity-dark mb-2">Security First Culture</h3>
+                    <p class="text-gray-600 text-sm">Evidence packs and security reports on request</p>
+                </div>
+                
+                <div id="feature-incident" class="bg-gradient-to-br from-gray-50 to-white border border-gray-200 rounded-xl p-6 hover:shadow-lg transition-all">
+                    <div class="w-16 h-16 bg-yellow-500/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-file-lines text-yellow-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-corefinity-dark mb-2">Post Incident Reviews</h3>
+                    <p class="text-gray-600 text-sm">Documented runbooks and improvement plans</p>
+                </div>
+                
+                <div id="feature-observability" class="bg-gradient-to-br from-gray-50 to-white border border-gray-200 rounded-xl p-6 hover:shadow-lg transition-all">
+                    <div class="w-16 h-16 bg-cyan-500/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-magnifying-glass-chart text-cyan-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-corefinity-dark mb-2">Observability & APM Access</h3>
+                    <p class="text-gray-600 text-sm">Logs and monitoring for faster diagnosis</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="performance-audits" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-corefinity-dark mb-4">Performance Audits</h2>
+                <p class="text-xl text-gray-600 mb-2">Proof beats promises. Explore our performance audits against leading competitors.</p>
+                <p class="text-2xl font-bold text-corefinity-blue">We are faster 100% of the time</p>
+            </div>
+            
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full">
+                        <thead class="bg-corefinity-dark text-white">
+                            <tr>
+                                <th class="px-6 py-4 text-left font-semibold">Category</th>
+                                <th class="px-6 py-4 text-center font-semibold">Home (Uncached)</th>
+                                <th class="px-6 py-4 text-center font-semibold">Home (Cached)</th>
+                                <th class="px-6 py-4 text-center font-semibold">Product (Uncached)</th>
+                                <th class="px-6 py-4 text-center font-semibold">Category (Uncached)</th>
+                                <th class="px-6 py-4 text-center font-semibold">Basket</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr class="hover:bg-gray-50">
+                                <td class="px-6 py-4 font-semibold text-corefinity-dark">Corefinity</td>
+                                <td class="px-6 py-4 text-center">
+                                    <span class="inline-block px-3 py-1 bg-green-100 text-green-700 rounded-full font-semibold">0.8s</span>
+                                </td>
+                                <td class="px-6 py-4 text-center">
+                                    <span class="inline-block px-3 py-1 bg-green-100 text-green-700 rounded-full font-semibold">0.2s</span>
+                                </td>
+                                <td class="px-6 py-4 text-center">
+                                    <span class="inline-block px-3 py-1 bg-green-100 text-green-700 rounded-full font-semibold">1.1s</span>
+                                </td>
+                                <td class="px-6 py-4 text-center">
+                                    <span class="inline-block px-3 py-1 bg-green-100 text-green-700 rounded-full font-semibold">0.9s</span>
+                                </td>
+                                <td class="px-6 py-4 text-center">
+                                    <span class="inline-block px-3 py-1 bg-green-100 text-green-700 rounded-full font-semibold">0.7s</span>
+                                </td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="px-6 py-4 font-semibold text-gray-700">Competitor A</td>
+                                <td class="px-6 py-4 text-center text-gray-600">2.4s</td>
+                                <td class="px-6 py-4 text-center text-gray-600">0.6s</td>
+                                <td class="px-6 py-4 text-center text-gray-600">3.2s</td>
+                                <td class="px-6 py-4 text-center text-gray-600">2.8s</td>
+                                <td class="px-6 py-4 text-center text-gray-600">2.1s</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="px-6 py-4 font-semibold text-gray-700">Competitor B</td>
+                                <td class="px-6 py-4 text-center text-gray-600">3.1s</td>
+                                <td class="px-6 py-4 text-center text-gray-600">0.8s</td>
+                                <td class="px-6 py-4 text-center text-gray-600">4.5s</td>
+                                <td class="px-6 py-4 text-center text-gray-600">3.6s</td>
+                                <td class="px-6 py-4 text-center text-gray-600">2.9s</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="px-6 py-4 font-semibold text-gray-700">Competitor C</td>
+                                <td class="px-6 py-4 text-center text-gray-600">2.7s</td>
+                                <td class="px-6 py-4 text-center text-gray-600">0.7s</td>
+                                <td class="px-6 py-4 text-center text-gray-600">3.8s</td>
+                                <td class="px-6 py-4 text-center text-gray-600">3.2s</td>
+                                <td class="px-6 py-4 text-center text-gray-600">2.5s</td>
+                            </tr>
+                            <tr class="bg-corefinity-light">
+                                <td class="px-6 py-4 font-bold text-corefinity-dark">Performance Difference</td>
+                                <td class="px-6 py-4 text-center font-bold text-corefinity-blue">3x Faster</td>
+                                <td class="px-6 py-4 text-center font-bold text-corefinity-blue">3x Faster</td>
+                                <td class="px-6 py-4 text-center font-bold text-corefinity-blue">3.5x Faster</td>
+                                <td class="px-6 py-4 text-center font-bold text-corefinity-blue">3.2x Faster</td>
+                                <td class="px-6 py-4 text-center font-bold text-corefinity-blue">3x Faster</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <button class="px-8 py-4 bg-corefinity-blue text-white rounded-lg hover:bg-blue-700 transition-colors font-semibold text-lg inline-flex items-center space-x-2">
+                    <span>View All of Our Performance Audits</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="client-testimonials" class="py-20 bg-gradient-to-br from-corefinity-dark to-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Watch Our Client Testimonials</h2>
+                <p class="text-xl text-gray-300">Hear directly from businesses we've helped transform</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-3 gap-8">
+                <div id="testimonial-video-1" class="bg-white/5 backdrop-blur-xl rounded-2xl overflow-hidden border border-white/10 hover:border-corefinity-blue transition-all">
+                    <div class="relative h-64 bg-gray-800 group cursor-pointer">
+                        <img class="w-full h-full object-cover opacity-70 group-hover:opacity-100 transition-opacity" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/493f167151-816abe3bdb669aa161d5.png" alt="professional businessman in modern office giving video testimonial" />
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="w-16 h-16 bg-corefinity-blue rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-play text-white text-xl ml-1"></i>
+                            </div>
+                        </div>
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-4">
+                            <div class="text-sm text-gray-300">3:45</div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">TechCorp Success Story</h3>
+                        <p class="text-gray-400 text-sm mb-4">How Corefinity helped us achieve 250% growth in 12 months</p>
+                        <div class="flex items-center space-x-3">
+                            <img src="https://leanlivingjourney.com/wp-content/uploads/2025/10/images-3.jpeg" alt="John" class="w-10 h-10 rounded-full object-cover">
+                            <div>
+                                <div class="font-semibold text-sm">John Smith</div>
+                                <div class="text-xs text-gray-400">CTO, TechCorp</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="testimonial-video-2" class="bg-white/5 backdrop-blur-xl rounded-2xl overflow-hidden border border-white/10 hover:border-corefinity-blue transition-all">
+                    <div class="relative h-64 bg-gray-800 group cursor-pointer">
+                        <img class="w-full h-full object-cover opacity-70 group-hover:opacity-100 transition-opacity" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/dfd5739a14-003494710abdc6c21759.png" alt="female business executive in corporate setting video interview" />
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="w-16 h-16 bg-corefinity-blue rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-play text-white text-xl ml-1"></i>
+                            </div>
+                        </div>
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-4">
+                            <div class="text-sm text-gray-300">4:12</div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">eCommerce Excellence</h3>
+                        <p class="text-gray-400 text-sm mb-4">Scaling our platform to handle millions of transactions</p>
+                        <div class="flex items-center space-x-3">
+                            <img src="https://leanlivingjourney.com/wp-content/uploads/2025/10/images-7.jpeg" alt="Sarah" class="w-10 h-10 rounded-full object-cover">
+                            <div>
+                                <div class="font-semibold text-sm">Sarah Johnson</div>
+                                <div class="text-xs text-gray-400">Director, Commerce Inc</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="testimonial-video-3" class="bg-white/5 backdrop-blur-xl rounded-2xl overflow-hidden border border-white/10 hover:border-corefinity-blue transition-all">
+                    <div class="relative h-64 bg-gray-800 group cursor-pointer">
+                        <img class="w-full h-full object-cover opacity-70 group-hover:opacity-100 transition-opacity" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/4255508b2a-4a1874ff9d36431eaf45.png" alt="software developer in tech startup office testimonial video" />
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="w-16 h-16 bg-corefinity-blue rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-play text-white text-xl ml-1"></i>
+                            </div>
+                        </div>
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-4">
+                            <div class="text-sm text-gray-300">2:58</div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Developer Experience</h3>
+                        <p class="text-gray-400 text-sm mb-4">Why developers love working with Corefinity infrastructure</p>
+                        <div class="flex items-center space-x-3">
+                            <img src="https://leanlivingjourney.com/wp-content/uploads/2025/10/images.jpeg" alt="Michael" class="w-10 h-10 rounded-full object-cover">
+                            <div>
+                                <div class="font-semibold text-sm">Michael Chen</div>
+                                <div class="text-xs text-gray-400">Lead Developer, ShopHub</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flex justify-center mt-12 space-x-4">
+                <button class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 transition-colors border border-white/20">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <button class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 transition-colors border border-white/20">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="technical-details" class="py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="bg-gradient-to-br from-corefinity-blue to-blue-700 rounded-3xl p-12 text-white text-center shadow-2xl">
+                <div class="w-20 h-20 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fa-solid fa-book text-white text-3xl"></i>
+                </div>
+                <h2 class="text-4xl font-bold mb-4">Need Technical Details?</h2>
+                <p class="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
+                    Explore our comprehensive documentation, API references, and technical specifications. Everything you need to understand our infrastructure and capabilities.
+                </p>
+                <button class="px-10 py-4 bg-white text-corefinity-blue rounded-lg hover:bg-gray-50 transition-colors font-bold text-lg inline-flex items-center space-x-3 shadow-lg">
+                    <i class="fa-solid fa-file-lines text-xl"></i>
+                    <span>View Support Docs</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+                <div class="mt-8 flex justify-center space-x-8 text-sm">
+                    <div class="flex items-center space-x-2">
+                        <i class="fa-solid fa-check-circle"></i>
+                        <span>API Documentation</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <i class="fa-solid fa-check-circle"></i>
+                        <span>Integration Guides</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <i class="fa-solid fa-check-circle"></i>
+                        <span>Best Practices</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer id="footer" class="bg-corefinity-dark text-white pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-12 mb-12">
+            <div class="lg:col-span-2">
+                <div class="flex items-center space-x-2 mb-6">
+                    <div class="w-10 h-10 bg-corefinity-blue rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-xl">C</span>
+                    </div>
+                    <span class="text-2xl font-bold">Corefinity</span>
+                </div>
+                <p class="text-gray-400 mb-6 leading-relaxed">
+                    Platform agnostic cloud and infrastructure specialists, modernizing hosting for mission-critical and ecommerce applications.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-corefinity-blue transition-colors">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-corefinity-blue transition-colors">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-corefinity-blue transition-colors">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-corefinity-blue transition-colors">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div>
+                <h3 class="text-lg font-bold mb-4">Solutions</h3>
+                <ul class="space-y-3">
+                    <li><a href="#" class="text-gray-400 hover:text-corefinity-blue transition-colors">Magento Hosting</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-corefinity-blue transition-colors">Laravel Hosting</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-corefinity-blue transition-colors">Shopware Hosting</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-corefinity-blue transition-colors">WordPress Hosting</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-corefinity-blue transition-colors">Custom Solutions</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3 class="text-lg font-bold mb-4">Company</h3>
+                <ul class="space-y-3">
+                    <li><a href="#" class="text-gray-400 hover:text-corefinity-blue transition-colors">About Us</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-corefinity-blue transition-colors">Case Studies</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-corefinity-blue transition-colors">Careers</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-corefinity-blue transition-colors">Blog</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-corefinity-blue transition-colors">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3 class="text-lg font-bold mb-4">Support</h3>
+                <ul class="space-y-3">
+                    <li><a href="#" class="text-gray-400 hover:text-corefinity-blue transition-colors">Documentation</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-corefinity-blue transition-colors">Help Center</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-corefinity-blue transition-colors">System Status</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-corefinity-blue transition-colors">API Reference</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-corefinity-blue transition-colors">Community</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+            <div class="text-gray-400 text-sm">
+                © 2025 Corefinity. All rights reserved.
+            </div>
+            <div class="flex space-x-6 text-sm">
+                <a href="#" class="text-gray-400 hover:text-corefinity-blue transition-colors">Privacy Policy</a>
+                <a href="#" class="text-gray-400 hover:text-corefinity-blue transition-colors">Terms of Service</a>
+                <a href="#" class="text-gray-400 hover:text-corefinity-blue transition-colors">Cookie Policy</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+window.addEventListener('load', function() {
+    const megaMenuTrigger = document.querySelector('nav .group');
+    const megaMenu = document.getElementById('mega-menu');
+    
+    if (megaMenuTrigger && megaMenu) {
+        let timeout;
+        
+        megaMenuTrigger.addEventListener('mouseenter', function() {
+            clearTimeout(timeout);
+            megaMenu.classList.add('active');
+        });
+        
+        megaMenuTrigger.addEventListener('mouseleave', function() {
+            timeout = setTimeout(function() {
+                megaMenu.classList.remove('active');
+            }, 300);
+        });
+        
+        megaMenu.addEventListener('mouseenter', function() {
+            clearTimeout(timeout);
+        });
+        
+        megaMenu.addEventListener('mouseleave', function() {
+            megaMenu.classList.remove('active');
+        });
+    }
+});
+</script>
+
+</body>
+</html>
